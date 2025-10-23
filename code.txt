@@ -1,0 +1,15 @@
+#Let's assume that this is a code file which brings out the new 
+#functionality of adding a theme feature in the application.
+<?php
+function my_theme_custom_background() {
+    $args = array(
+        'default-color' => 'ffffff', // Default background color (white)
+        'default-image' => '', // Default background image URL (none)
+        'wp-head-callback' => '_custom_background_cb', // Callback function for outputting CSS
+        'admin-head-callback' => '', // Callback function for admin head
+        'admin-preview-callback' => '', // Callback function for admin preview
+    );
+    add_theme_support( 'custom-background', $args );
+}
+add_action( 'after_setup_theme', 'my_theme_custom_background' );
+?>

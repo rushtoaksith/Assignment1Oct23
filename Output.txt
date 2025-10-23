@@ -1,0 +1,1 @@
+The file responsible displaying the output to the user. Usally, a frontend (javascript) file. 
